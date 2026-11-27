@@ -3,6 +3,23 @@
   "channel": "android",
   "releases": [
     {
+      "version": "1.0.26",
+      "date": "2026-11-27",
+      "title": "Santuario VIP / VIP Sanctuary",
+      "entries": [
+        {
+          "category": "contenido",
+          "text": "Mapa nuevo: el Santuario VIP, sólo para el VIP Pacto del Señor (VIP 3). Sin PvP ni duelos, con tiendas y NPC en la llegada y bichos de Dungeon, Lost Tower 7, Tarkan, Icarus y Blood Castle 7. Se entra con /move santuario o desde la M."
+        },
+        {
+          "category": "contenido",
+          "text": "New map: the VIP Sanctuary, only for the Lord's Pact VIP (VIP 3). No PvP or duels, with shops and NPCs at the arrival point and monsters from Dungeon, Lost Tower 7, Tarkan, Icarus and Blood Castle 7. Enter with /move santuario or from the M window."
+        }
+      ],
+      "download_bytes": 7968463,
+      "files_changed": 181
+    },
+    {
       "version": "1.0.25",
       "date": "2026-11-20",
       "title": "Wings of Satan para el Dark Lord / Wings of Satan for the Dark Lord",
