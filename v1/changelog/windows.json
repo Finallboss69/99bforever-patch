@@ -3,6 +3,23 @@
   "channel": "windows",
   "releases": [
     {
+      "version": "1.0.18",
+      "date": "2026-12-08",
+      "title": "Servidor nuevo / New server",
+      "entries": [
+        {
+          "category": "servidor",
+          "text": "Mudamos 99B Forever a un servidor nuevo. Tu cuenta, tus personajes y tus ítems siguen igual: esta actualización sólo le enseña al juego la dirección nueva."
+        },
+        {
+          "category": "servidor",
+          "text": "We moved 99B Forever to a new server. Your account, characters and items are untouched: this update only teaches the game the new address."
+        }
+      ],
+      "download_bytes": 183094,
+      "files_changed": 2
+    },
+    {
       "version": "1.0.17",
       "date": "2026-11-27",
       "title": "Santuario VIP / VIP Sanctuary",
