@@ -3,6 +3,23 @@
   "channel": "android",
   "releases": [
     {
+      "version": "1.0.28",
+      "date": "2026-12-08",
+      "title": "Servidor nuevo / New server",
+      "entries": [
+        {
+          "category": "servidor",
+          "text": "La lista de servidores del juego ya apunta al servidor nuevo de 99B Forever."
+        },
+        {
+          "category": "servidor",
+          "text": "The in-game server list now points to the new 99B Forever server."
+        }
+      ],
+      "download_bytes": 346,
+      "files_changed": 1
+    },
+    {
       "version": "1.0.27",
       "date": "2026-12-08",
       "title": "Servidor nuevo / New server",
